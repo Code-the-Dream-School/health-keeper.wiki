@@ -14,5 +14,6 @@
 3. Manual testing has been done.
 4. Screenshots taken and attached to PR, if applicable.
 5. Tag all other members of practicum team.
+6. Move issue on project board to Code Review
 
  
